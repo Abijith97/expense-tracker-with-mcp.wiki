@@ -3,6 +3,7 @@
 - [Home](https://github.com/Abijith97/expense-tracker-with-mcp/wiki/Home)
 - [BMTC payment persona](https://github.com/Abijith97/expense-tracker-with-mcp/wiki/Persona-BMTC-Expenditure)
 - [Running tests, CI and coverage](https://github.com/Abijith97/expense-tracker-with-mcp/wiki/Testing)
+- [Emulator SMS system tests](https://github.com/Abijith97/expense-tracker-with-mcp/wiki/System-Tests-Emulator)
 
 ## Method test plans
 
